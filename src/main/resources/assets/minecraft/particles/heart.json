@@ -2,14 +2,26 @@
   "textures": [
     "minecraft:heart",
     "prideful_animals:heart_ace",
+    "prideful_animals:heart_agender",
+    "prideful_animals:heart_aroace",
+    "prideful_animals:heart_aromantic",
     "prideful_animals:heart_bi",
+    "prideful_animals:heart_demiboy",
+    "prideful_animals:heart_demigirl",
+    "prideful_animals:heart_demiromantic",
+    "prideful_animals:heart_demisexual",
     "prideful_animals:heart_gay",
+    "prideful_animals:heart_genderfluid",
+    "prideful_animals:heart_genderqueer",
     "prideful_animals:heart_intersex",
     "prideful_animals:heart_lesbian",
     "prideful_animals:heart_nb",
+    "prideful_animals:heart_omnisexual",
     "prideful_animals:heart_pan",
+    "prideful_animals:heart_polysexual",
     "prideful_animals:heart_pride",
     "prideful_animals:heart_progress",
+    "prideful_animals:heart_straightally",
     "prideful_animals:heart_trans"
   ]
 }
